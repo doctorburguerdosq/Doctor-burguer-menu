@@ -1,0 +1,1 @@
+const backTop=document.getElementById('backTop');window.addEventListener('scroll',()=>{backTop.style.display=window.scrollY>450?'block':'none'});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
